@@ -4,6 +4,13 @@
 
 Play single-deck blackjack locally, compare the exact solver with a trained neural estimate, play heads-up Hold’em against a bot, or vary a river range. Open CardLab.html directly to play offline. See [poker benchmarks](Poker_Benchmarks.md) for results and reproduction steps. One shared local table, virtual chips only.
 
+## Source layout
+
+- Python and PyTorch train the fold predictor in `backend/train_fold.py`.
+- C++20 evaluates hands and benchmarks parallel showdowns in `native/`.
+- JavaScript runs the interactive table and uses the exported network weights.
+- `CardLab.html` and `site/cardlab/` are generated distributions. Edit the sources in `backend/` and rebuild with the commands in the benchmark report.
+
 ## Quick start
 
 From this folder on macOS or Linux with Make, C++20 and Python 3.11 or newer, run these commands.
