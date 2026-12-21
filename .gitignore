@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+*.py[cod]
+*.so
+*.dylib
+*.zip
+.DS_Store
+.env*
+*.pem
+*.key
+BLACKJACK_IMPLEMENTATION*.md
+Blackjack_Lab_Brief.md

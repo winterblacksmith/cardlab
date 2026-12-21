@@ -1,0 +1,4 @@
+Exact 10000 rivers p50/p95 us 19.292 24.542
+MC 64 mean_us MAE disagreements regret_chips 3.0216 0.0368457 454 0.158188
+MC 256 mean_us MAE disagreements regret_chips 12.0468 0.0184751 235 0.0373636
+MC 1024 mean_us MAE disagreements regret_chips 49.1227 0.00930366 133 0.0116061

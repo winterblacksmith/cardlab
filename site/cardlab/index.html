@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>CardLab · Decision studio</title>
+
+<link rel="stylesheet" href="./table.css"><div class="backlink"><a href="/projects/#cardlab">← Shishir Lohar · Projects</a><span>Practice table · Virtual chips</span></div><header>
+<div class="brand"><div class="logo" aria-hidden="true">♠</div>CardLab</div>
+<nav><button id="bj" class="on">Blackjack</button><button id="holdTab">Hold’em</button><button id="pk">River lab</button></nav>
+<div class="bank"><span class="coin"></span><div><small>Balance</small><strong id="balance">100 chips</strong></div></div>
+</header>
+<main>
+<section class="table">
+<div class="felt">
+<div id="activeStake" hidden></div><div id="shoe" class="shoe" aria-hidden="true"></div><div class="chips" aria-hidden="true"><span class="coin"></span><span class="coin"></span></div>
+<div class="seat"><span id="topName">Dealer</span><span class="score" id="dScore" hidden></span></div>
+<div class="stack" id="dRow"></div>
+<div class="center" role="status"><strong id="headline">Blackjack</strong><span id="detail">Blackjack pays 3 to 2</span></div>
+<div class="seat"><span id="bottomName">Your hand</span><span class="score" id="pScore" hidden></span></div>
+<div class="stack" id="pRow"></div>
+</div>
+<div id="betbar" hidden>
+<div class="row"><div id="tray" role="group" aria-label="Choose a bet"></div>
+<div class="amount"><label for="stakeInput" class="label">Bet</label>
+<button id="less" aria-label="Subtract one chip">−</button>
+<input id="stakeInput" type="number" min="1" step="1" value="1" inputmode="numeric" aria-describedby="betHint">
+<button id="more" aria-label="Add one chip">+</button>
+<button id="maximum">Max</button></div></div>
+<p id="betHint" role="status"></p></div>
+<div class="actions" id="actions"></div>
+</section>
+<aside>
+<div class="row"><h2 id="sideTitle">Decision lab</h2><select id="pace" aria-label="Deal speed"><option value="1.55">Slow</option><option value="1" selected>Normal</option><option value=".5">Fast</option><option value="0">Instant</option></select></div>
+<div id="insight"></div>
+<div id="history"><div class="row"><small>Hand history</small><button class="plain" id="replay">↻ Replay</button></div><div id="log" class="log" role="log"></div></div>
+<div class="row foot" id="foot"><p id="stakeInfo">Minimum · 1 chip</p><button class="plain" id="reset">Reset table</button></div>
+</aside>
+</main>
+
+<main id="hold" hidden>
+<section class="table">
+<div class="felt">
+<div id="opp" class="seat"></div><div class="stack" id="oppCards"></div>
+<div class="center" aria-live="polite"><strong id="potLabel"></strong><span id="round"></span></div>
+<div class="stack" id="community"></div>
+<div class="seat sub" id="myRank"></div>
+<div class="stack" id="mine"></div><div class="seat" id="heroSeat"></div>
+</div>
+<div class="row" id="sizing"><label for="sizeBet" id="sizeLabel"></label><input type="range" id="sizeBet"><button class="plain" id="half">½ pot</button><button class="plain" id="allIn">All in</button></div>
+<div class="actions" id="pMoves"></div>
+</section>
+<aside>
+<div class="row"><h2>Hold’em lab</h2><small id="handNo"></small></div>
+<div id="odds"></div>
+<div id="predict"></div>
+<div class="row"><small>Hand history</small><span id="session" class="sub"></span></div>
+<div class="log" id="phistory" role="log"></div>
+<div class="row foot"><p>Blinds 1 / 2 · 100 per seat</p><button id="restartP" class="plain">Reset session</button></div>
+</aside>
+</main>
+<p id="err" role="alert"></p>
+<footer><span id="rules">Single deck · Dealer stands on soft 17 · Blackjack pays 3 to 2</span><span>Virtual chips · Offline · JavaScript solver · Precomputed uniform river equity</span></footer>
+<script src="./table.js"></script></html>

@@ -1,0 +1,9 @@
+python3 backend/benchmark.py
+arm64 Darwin 3.13.3
+Python river n=101 median 50496.92 us p99 194484.21 us
+C++ river n=2000 median 22.73 us p99 168.12 us
+C++ exact 16 v T n=2000 median 30.38 us p99 64.00 us
+1 workers 36.55 million trials/s
+2 workers 87.22 million trials/s
+4 workers 167.29 million trials/s
+8 workers 196.77 million trials/s

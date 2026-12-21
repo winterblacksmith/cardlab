@@ -1,0 +1,2 @@
+mlp 8000 training shoes, 2000 held-out shoes
+Action agreement 95.35%, mean regret 0.001203 chips, EV MAE 0.026390

@@ -1,0 +1,44 @@
+<style>
+#hold .stack{min-height:0;margin:8px auto}
+#hold .card,#hold .ghost{width:clamp(50px,12vw,76px);height:clamp(75px,17vw,108px)}
+#hold .corner,#hold .pips i,#hold .corner i{font-size:clamp(11px,2.7vw,16px)}
+#hold .royal{font-size:29px}
+#hold .center{height:60px}
+#hold .felt{padding:14px 10px}
+#hold .actions{min-height:66px;padding:12px}
+#hold .actions button{min-width:0}
+#hold input[type=range]{width:35%;flex:1}
+#sizing{padding:13px 18px 0;flex-wrap:wrap}
+#phistory{max-height:158px}
+#hold .meter{height:7px;background:#384943;border-radius:8px;margin:8px 0 12px;overflow:hidden}
+#hold .meter div{height:100%;background:#95eaca}
+#hold .seat{height:24px}
+#hold .sub{color:#edce92;font-size:13px}
+#hold p{font-size:13px}
+#hold .stack .card{animation:arrival .26s ease-out}
+@keyframes arrival{from{transform:translate(18px,-16px) rotate(5deg);opacity:.3}}
+@media(prefers-reduced-motion:reduce){#hold .stack .card{animation:none}}
+@media(max-width:570px){nav button{padding:9px 3px;font-size:13px}}
+#hold summary{cursor:pointer;color:#edce92;font-size:13px;margin-top:8px}#hold details p{margin-top:7px}#hold .sub{margin-top:6px}#predict:empty{display:none}
+</style>
+<main id="hold" hidden>
+<section class="table">
+<div class="felt">
+<div id="opp" class="seat"></div><div class="stack" id="oppCards"></div>
+<div class="center" aria-live="polite"><strong id="potLabel"></strong><span id="round"></span></div>
+<div class="stack" id="community"></div>
+<div class="seat sub" id="myRank"></div>
+<div class="stack" id="mine"></div><div class="seat" id="heroSeat"></div>
+</div>
+<div class="row" id="sizing"><label for="sizeBet" id="sizeLabel"></label><input type="range" id="sizeBet"><button class="plain" id="half">½ pot</button><button class="plain" id="allIn">All in</button></div>
+<div class="actions" id="pMoves"></div>
+</section>
+<aside>
+<div class="row"><h2>Hold’em lab</h2><small id="handNo"></small></div>
+<div id="odds"></div>
+<div id="predict"></div>
+<div class="row"><small>Hand history</small><span id="session" class="sub"></span></div>
+<div class="log" id="phistory" role="log"></div>
+<div class="row foot"><p>Blinds 1 / 2 · 100 per seat</p><button id="restartP" class="plain">Reset session</button></div>
+</aside>
+</main>
