@@ -1,0 +1,3 @@
+# Standalone export from backend/build_offline.py and portfolio export from backend/publish_static.py
+/CardLab.html linguist-generated=true
+/site/cardlab/** linguist-generated=true
